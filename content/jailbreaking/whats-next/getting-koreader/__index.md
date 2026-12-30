@@ -3,6 +3,7 @@ layout: default
 parent: What's Next?
 title: Getting KOReader
 slug: index
+kofi: https://liberapay.com/KOReader
 weight: 3
 ---
 
